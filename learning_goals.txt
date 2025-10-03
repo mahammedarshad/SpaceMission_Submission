@@ -1,0 +1,3 @@
+1. Learn node.js basics so i can run backend scripts and understand server-side code.
+2.Master the Git workflow (init,add,commit,push) and confidently publish to gitHub.
+3.Learn to write clear Documentations and tests so other can run and verify my work.
